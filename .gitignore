@@ -1,0 +1,4 @@
+venv/
+fine_tuned_gpt2/
+__pycache__/
+*.pyc
